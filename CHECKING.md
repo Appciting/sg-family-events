@@ -47,6 +47,11 @@ spread across the island, and a mix of categories.
 - `price`: what a family pays ("Free", "$12 per child", "Free, registration
   needed"). Set `free: true` only if it costs nothing.
 - `booking`: only if needed ("Register on onePA; limited spots").
+- `image`: every event should have one. Use the organiser's own picture for
+  this event: the page's `og:image` (share image) if it shows this event,
+  otherwise the main event picture on the page. https only, and check the
+  URL opens as an image. Never use a picture from an aggregator or a stock
+  site. Big files are fine: the app's feed shrinks them for phones.
 - Set `checked` to today's date (Singapore), even if nothing else changed.
 - Run `node tools/validate.mjs` and fix every problem it prints.
 

@@ -24,7 +24,8 @@
       "summary": "An hour of stories and art-making around the Gallery's artworks for young children and their grown-ups.",
       "indoor": 1,
       "mrt": "City Hall",
-      "stay": 60
+      "stay": 60,
+      "image": "https://www.nationalgallery.sg/content/dam/whats-on/exhibitions/art-alive/art-alive-feb-website.jpg.thumb.800.480.png"
     },
     {
       "id": "ngs-artventure-camp",
@@ -50,7 +51,8 @@
       "summary": "A one-day drop-off art camp exploring the Gallery's exhibitions. Parents are invited back at 3.50pm to see the children's work.",
       "indoor": 1,
       "mrt": "City Hall",
-      "stay": 360
+      "stay": 360,
+      "image": "https://www.nationalgallery.sg/content/dam/whats-on/workshops/artventure/artventure-camp-desktop-dec2026.jpg.thumb.800.480.png"
     },
     {
       "id": "ngs-lets-create-mask",
@@ -75,7 +77,8 @@
       "summary": "Children design a mask about themselves in a two-hour drop-off workshop. All materials are provided and no art experience is needed.",
       "indoor": 1,
       "mrt": "City Hall",
-      "stay": 120
+      "stay": 120,
+      "image": "https://www.nationalgallery.sg/content/dam/whats-on/workshops/lets-create/Lets-Create-thumbnail-Dec2026.jpg.thumb.800.480.png"
     },
     {
       "id": "ngs-saturday-goes-pop",
@@ -99,7 +102,8 @@
       "summary": "An opening-weekend day for the Pop after Pop exhibition with live music, a mascot meet, printmaking and caricatures. Check which activities need an exhibition ticket.",
       "indoor": 2,
       "mrt": "City Hall",
-      "stay": 120
+      "stay": 120,
+      "image": "https://www.nationalgallery.sg/content/dam/whats-on/festivals/saturday-goes-pop/saturday-goes-pop-opening-website-banner.jpg.thumb.800.480.png"
     },
     {
       "id": "cmsg-money-town",
@@ -159,7 +163,8 @@
       "summary": "A hands-on exhibition where children earn, save, spend and give play money around a pretend town, with a separate play area for under-4s. Closed Mondays.",
       "indoor": 1,
       "mrt": "City Hall",
-      "stay": 105
+      "stay": 105,
+      "image": "https://www.heritage.sg/childrensmuseum/childrensmuseum/-/media/cmsg/2026/money-exhibition-opening---nov-2026/money-exhibition-kv/money-exhibition-kv---placeholder-22-oct-2026/money-town-kv-landscape-2.png"
     },
     {
       "id": "jewel-pokemon-30th-displays",
@@ -225,7 +230,8 @@
       "summary": "Giant Pokémon displays, including a 3-metre Pikachu, around the Forest Valley, plus small hidden photo spots to hunt for by following Pokémon footprints.",
       "indoor": 1,
       "mrt": "Changi Airport",
-      "stay": 60
+      "stay": 60,
+      "image": "https://www.changiairport.com/content/dam/changiairport/sg/airport/seasonal/events-and-campaigns/2026/cfv-2026/pokemon-30th-anniversary-pokexciting-and-pokegenic-displays/jewel-pokexciting.png?wid=1200"
     },
     {
       "id": "sbg-evolution-garden-hunt",
@@ -255,7 +261,8 @@
       "summary": "Pick up an activity sheet and hunt through the Evolution Garden, then redeem a prize while stocks last. Last sheet out at 4pm.",
       "indoor": 0,
       "mrt": "Botanic Gardens",
-      "stay": 60
+      "stay": 60,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/sbg/sbg-edu/june-2024/june-prog-photo.jpg"
     },
     {
       "id": "sbg-evolution-garden-tour",
@@ -283,7 +290,8 @@
       "summary": "A free 90-minute guided family walk through the Evolution Garden, from ancient plants to the present day.",
       "indoor": 0,
       "mrt": "Botanic Gardens",
-      "stay": 90
+      "stay": 90,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/sbg/sbg-edu/nov-dec-2026/card-evolution-garden-tour.png"
     },
     {
       "id": "sbwr-whats-in-my-water",
@@ -307,7 +315,8 @@
       "booking": "Register on site 15 minutes before; 15 places, first come first served",
       "summary": "A morning walk about how water moves through the wetland and the plants and animals at the water's edge. May be cancelled in bad weather.",
       "indoor": 0,
-      "stay": 90
+      "stay": 90,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/sungei-buloh/what%27s-in-my-water/what%27s-in-my-water-card.jpg"
     },
     {
       "id": "sbwr-whats-in-my-mangrove",
@@ -331,7 +340,8 @@
       "booking": "Register on site 15 minutes before; 15 places, first come first served",
       "summary": "A guided walk on how mangrove plants survive flooding and salty mud, and why mangroves matter. May be cancelled in bad weather.",
       "indoor": 0,
-      "stay": 90
+      "stay": 90,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/sungei-buloh/what%27s-in-my-mangrove/hero-mangrove4.jpg"
     },
     {
       "id": "fcp-heritage-on-the-hill",
@@ -356,7 +366,8 @@
       "summary": "A volunteer-led walk through 700 years of Fort Canning's history, with a look at artefacts found on the hill.",
       "indoor": 0,
       "mrt": "Fort Canning",
-      "stay": 120
+      "stay": 120,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/fort-canning-park/heritage-on-the-hill-guided-tour/fcp-heritage-tour-card.jpg"
     },
     {
       "id": "fcp-trees-of-the-fort",
@@ -381,7 +392,8 @@
       "summary": "A guided walk to the park's remarkable trees, including a thorny Kapok, a Banyan with hanging roots and a Baobab.",
       "indoor": 0,
       "mrt": "Fort Canning",
-      "stay": 90
+      "stay": 90,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/fort-canning-park/trees-of-the-fort-guided-tour/terap-heritage-tree-%281%29-%28credit-national-parks-board%29.jpg"
     },
     {
       "id": "fcp-creepy-crawlies-tour",
@@ -406,7 +418,8 @@
       "summary": "A guided tour of an indoor exhibition of Singapore's insects and spiders, with live specimens and microscope images, plus the building's history.",
       "indoor": 1,
       "mrt": "Fort Canning",
-      "stay": 90
+      "stay": 90,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/fort-canning-park/insect-exhibition_digital-poster.jpg"
     },
     {
       "id": "nparks-coney-island-ecolife-walk",
@@ -432,7 +445,8 @@
       "booking": "Register online (separate adult and child places)",
       "summary": "A free volunteer-led walk exploring Coney Island's wildlife and history.",
       "indoor": 0,
-      "stay": 90
+      "stay": 90,
+      "image": "https://www.nparks.gov.sg/images/default-source/events/parks-north-east/coney-island-park/227.jpg"
     }
   ]
 }
