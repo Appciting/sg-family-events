@@ -1,4 +1,438 @@
 {
   "checked": "2026-12-07",
-  "events": []
+  "events": [
+    {
+      "id": "ngs-gallery-storymakers",
+      "title": "Gallery StoryMakers!",
+      "organiser": "National Gallery Singapore",
+      "url": "https://www.nationalgallery.sg/sg/en/workshops/Gallery-StoryMakers.html",
+      "venue": "Singapore Courtyard, City Hall Wing Level 2, National Gallery Singapore, 1 St Andrew's Rd",
+      "lat": 1.2903,
+      "lon": 103.8515,
+      "category": "workshop",
+      "dates": [
+        "2026-12-12"
+      ],
+      "time": [
+        "11:00",
+        "12:00"
+      ],
+      "age": "4–8 years, with an adult",
+      "price": "$15 per person (each child and adult needs a ticket)",
+      "free": false,
+      "booking": "Register online; arrive 10 minutes early",
+      "summary": "An hour of stories and art-making around the Gallery's artworks for young children and their grown-ups.",
+      "indoor": 1,
+      "mrt": "City Hall",
+      "stay": 60
+    },
+    {
+      "id": "ngs-artventure-camp",
+      "title": "ARTventure Camp: Guardians of the Gallery!",
+      "organiser": "National Gallery Singapore",
+      "url": "https://www.nationalgallery.sg/sg/en/workshops/artventure.html",
+      "venue": "Expression Workshop, Keppel Centre for Art Education, City Hall Wing Level 1, National Gallery Singapore",
+      "lat": 1.2903,
+      "lon": 103.8515,
+      "category": "workshop",
+      "dates": [
+        "2026-12-11",
+        "2026-12-18"
+      ],
+      "time": [
+        "10:30",
+        "16:30"
+      ],
+      "age": "7–12 years",
+      "price": "$75 per child, lunch included",
+      "free": false,
+      "booking": "Register online; drop-off programme",
+      "summary": "A one-day drop-off art camp exploring the Gallery's exhibitions. Parents are invited back at 3.50pm to see the children's work.",
+      "indoor": 1,
+      "mrt": "City Hall",
+      "stay": 360
+    },
+    {
+      "id": "ngs-lets-create-mask",
+      "title": "Let's Create! A Mask Like Me Workshop",
+      "organiser": "National Gallery Singapore",
+      "url": "https://www.nationalgallery.sg/sg/en/workshops/Lets-create.html",
+      "venue": "Expression Workshop, Keppel Centre for Art Education, City Hall Wing Level 1, National Gallery Singapore",
+      "lat": 1.2903,
+      "lon": 103.8515,
+      "category": "workshop",
+      "dates": [
+        "2026-12-12"
+      ],
+      "time": [
+        "14:00",
+        "16:00"
+      ],
+      "age": "7–12 years",
+      "price": "$25 per child, includes a voucher for a Pop after Pop exhibition ticket",
+      "free": false,
+      "booking": "Register online; drop-off programme",
+      "summary": "Children design a mask about themselves in a two-hour drop-off workshop. All materials are provided and no art experience is needed.",
+      "indoor": 1,
+      "mrt": "City Hall",
+      "stay": 120
+    },
+    {
+      "id": "ngs-saturday-goes-pop",
+      "title": "Saturday goes Pop!",
+      "organiser": "National Gallery Singapore",
+      "url": "https://www.nationalgallery.sg/sg/en/festivals/Saturday-goes-Pop.html",
+      "venue": "Around National Gallery Singapore, 1 St Andrew's Rd",
+      "lat": 1.2903,
+      "lon": 103.8515,
+      "category": "festival",
+      "dates": [
+        "2026-12-12"
+      ],
+      "time": [
+        "10:00",
+        "22:00"
+      ],
+      "age": "All ages",
+      "price": "Some activities free (MILO van, mascot); others need a Pop after Pop ticket (from $15) or paid registration",
+      "free": false,
+      "summary": "An opening-weekend day for the Pop after Pop exhibition with live music, a mascot meet, printmaking and caricatures. Check which activities need an exhibition ticket.",
+      "indoor": 2,
+      "mrt": "City Hall",
+      "stay": 120
+    },
+    {
+      "id": "cmsg-money-town",
+      "title": "Money Town: Make It Count!",
+      "organiser": "Children's Museum Singapore",
+      "url": "https://www.heritage.sg/childrensmuseum/whatson/exhibitions/2026_11---money-town-make-it-count",
+      "venue": "Children's Museum Singapore, 23-B Coleman St",
+      "lat": 1.2928,
+      "lon": 103.8488,
+      "category": "exhibition",
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17"
+      ],
+      "time": [
+        "09:00",
+        "17:45"
+      ],
+      "age": "Designed for 5–9; under-4s play space",
+      "price": "Free for Singaporeans and PRs; others $10 per child, $15 per adult",
+      "free": false,
+      "booking": "Book a timed slot online (9am, 11am, 2pm or 4pm); walk-ins limited",
+      "summary": "A hands-on exhibition where children earn, save, spend and give play money around a pretend town, with a separate play area for under-4s. Closed Mondays.",
+      "indoor": 1,
+      "mrt": "City Hall",
+      "stay": 105
+    },
+    {
+      "id": "jewel-pokemon-30th-displays",
+      "title": "Pokémon 30th Anniversary PokéXciting! Displays",
+      "organiser": "Changi Airport Group / Jewel Changi Airport",
+      "url": "https://www.changiairport.com/en/happenings/events-directory/pokemon-30th-anniversary-pokexciting-and-pokegenic-displays.html",
+      "venue": "Jewel Forest Valley and around Levels 1–2, Jewel Changi Airport, 78 Airport Blvd",
+      "lat": 1.3602,
+      "lon": 103.9897,
+      "category": "exhibition",
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-18"
+      ],
+      "time": [
+        "10:00",
+        "23:00"
+      ],
+      "age": "All ages",
+      "price": "Free",
+      "free": true,
+      "summary": "Giant Pokémon displays, including a 3-metre Pikachu, around the Forest Valley, plus small hidden photo spots to hunt for by following Pokémon footprints.",
+      "indoor": 1,
+      "mrt": "Changi Airport",
+      "stay": 60
+    },
+    {
+      "id": "sbg-evolution-garden-hunt",
+      "title": "Gardens-A-Glow: Evolution Garden Hunt",
+      "organiser": "NParks / Singapore Botanic Gardens",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/NovDec26/4264_School-Holiday-Programmes-at-the-Singapore-Botanic-Gardens-November-December-2026",
+      "venue": "Evolution Garden, Singapore Botanic Gardens (sheets from Nassim or Bukit Timah Visitor Service Desk)",
+      "lat": 1.317,
+      "lon": 103.8158,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "time": [
+        "09:00",
+        "17:00"
+      ],
+      "age": "Primary 1 and up, with a parent",
+      "price": "Free",
+      "free": true,
+      "summary": "Pick up an activity sheet and hunt through the Evolution Garden, then redeem a prize while stocks last. Last sheet out at 4pm.",
+      "indoor": 0,
+      "mrt": "Botanic Gardens",
+      "stay": 60
+    },
+    {
+      "id": "sbg-evolution-garden-tour",
+      "title": "From Prehistoric to Present: Evolution Garden Tour",
+      "organiser": "NParks / Singapore Botanic Gardens",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/NovDec26/4264_School-Holiday-Programmes-at-the-Singapore-Botanic-Gardens-November-December-2026",
+      "venue": "Meet at Visitor Service Desk, Nassim Entrance, Singapore Botanic Gardens",
+      "lat": 1.317,
+      "lon": 103.8158,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "time": [
+        "09:00",
+        "11:00"
+      ],
+      "age": "Primary 1 and up, with a parent",
+      "price": "Free",
+      "free": true,
+      "booking": "Register online for the 9am or 9.30am session",
+      "summary": "A free 90-minute guided family walk through the Evolution Garden, from ancient plants to the present day.",
+      "indoor": 0,
+      "mrt": "Botanic Gardens",
+      "stay": 90
+    },
+    {
+      "id": "sbwr-whats-in-my-water",
+      "title": "What's in my water? (guided walk)",
+      "organiser": "NParks / Sungei Buloh Wetland Reserve",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/SBWRWAT2/1860_What-s-in-my-water",
+      "venue": "Information Counter, Visitor Centre, Sungei Buloh Wetland Reserve, 60 Kranji Way",
+      "lat": 1.4402,
+      "lon": 103.7353,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-12"
+      ],
+      "time": [
+        "09:30",
+        "11:00"
+      ],
+      "age": "5 years and up",
+      "price": "Free",
+      "free": true,
+      "booking": "Register on site 15 minutes before; 15 places, first come first served",
+      "summary": "A morning walk about how water moves through the wetland and the plants and animals at the water's edge. May be cancelled in bad weather.",
+      "indoor": 0,
+      "stay": 90
+    },
+    {
+      "id": "sbwr-whats-in-my-mangrove",
+      "title": "What's in my mangrove? (guided walk)",
+      "organiser": "NParks / Sungei Buloh Wetland Reserve",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/SBWRMAN8/1859_What-s-in-my-mangrove",
+      "venue": "Information Counter, Visitor Centre, Sungei Buloh Wetland Reserve, 60 Kranji Way",
+      "lat": 1.4402,
+      "lon": 103.7353,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-19"
+      ],
+      "time": [
+        "09:30",
+        "11:00"
+      ],
+      "age": "5 years and up",
+      "price": "Free",
+      "free": true,
+      "booking": "Register on site 15 minutes before; 15 places, first come first served",
+      "summary": "A guided walk on how mangrove plants survive flooding and salty mud, and why mangroves matter. May be cancelled in bad weather.",
+      "indoor": 0,
+      "stay": 90
+    },
+    {
+      "id": "fcp-heritage-on-the-hill",
+      "title": "Heritage on the Hill Guided Tour",
+      "organiser": "NParks / Fort Canning Park",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/FCP_HT16/4172_Heritage-on-the-Hill-Guided-Tour",
+      "venue": "Fort Canning Park",
+      "lat": 1.2952,
+      "lon": 103.8468,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-12"
+      ],
+      "time": [
+        "10:00",
+        "12:00"
+      ],
+      "age": "Families; under-13s with an adult",
+      "price": "Free",
+      "free": true,
+      "booking": "Register online; limited places",
+      "summary": "A volunteer-led walk through 700 years of Fort Canning's history, with a look at artefacts found on the hill.",
+      "indoor": 0,
+      "mrt": "Fort Canning",
+      "stay": 120
+    },
+    {
+      "id": "fcp-trees-of-the-fort",
+      "title": "Trees of the Fort Guided Tour",
+      "organiser": "NParks / Fort Canning Park",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/FCP_TF12/4175_Trees-of-the-Fort-Guided-Tour",
+      "venue": "Fort Canning Park",
+      "lat": 1.2952,
+      "lon": 103.8468,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-19"
+      ],
+      "time": [
+        "10:00",
+        "11:30"
+      ],
+      "age": "Families; under-13s with an adult",
+      "price": "Free",
+      "free": true,
+      "booking": "Register online",
+      "summary": "A guided walk to the park's remarkable trees, including a thorny Kapok, a Banyan with hanging roots and a Baobab.",
+      "indoor": 0,
+      "mrt": "Fort Canning",
+      "stay": 90
+    },
+    {
+      "id": "fcp-creepy-crawlies-tour",
+      "title": "Guided Tour: Hidden World – Creepy Crawlies of Singapore",
+      "organiser": "NParks / Fort Canning Park",
+      "url": "https://www.nparks.gov.sg/visit/events/event-detail/FCP_TE/4179_Guided-Tour-of-Hidden-World-Creepy-Crawlies-of-Singapore-and-Fort-Canning-Centre-A-Century-of-Transformation",
+      "venue": "Fort Canning Centre, 5 Cox Terrace",
+      "lat": 1.2952,
+      "lon": 103.8468,
+      "category": "exhibition",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": [
+        "10:00",
+        "11:30"
+      ],
+      "age": "Families; under-13s with an adult",
+      "price": "Free",
+      "free": true,
+      "booking": "Register online",
+      "summary": "A guided tour of an indoor exhibition of Singapore's insects and spiders, with live specimens and microscope images, plus the building's history.",
+      "indoor": 1,
+      "mrt": "Fort Canning",
+      "stay": 90
+    },
+    {
+      "id": "nparks-coney-island-ecolife-walk",
+      "title": "Ecolife Guided Walk @ Coney Island Park",
+      "organiser": "NParks",
+      "url": "https://www.nparks.gov.sg/visit/parks/park-detail/coney-island-park",
+      "venue": "Coney Island Park, Punggol (meet at the West Entrance, near Punggol Point Walk)",
+      "lat": 1.4099,
+      "lon": 103.9231,
+      "category": "outdoor",
+      "dates": [
+        "2026-12-12",
+        "2026-12-19",
+        "2027-01-02"
+      ],
+      "time": [
+        "09:30",
+        "11:00"
+      ],
+      "age": "Adults and children",
+      "price": "Free",
+      "free": true,
+      "booking": "Register online (separate adult and child places)",
+      "summary": "A free volunteer-led walk exploring Coney Island's wildlife and history.",
+      "indoor": 0,
+      "stay": 90
+    }
+  ]
 }
